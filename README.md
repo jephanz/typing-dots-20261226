@@ -1,6 +1,6 @@
 # typing-dots-20261226
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/jephanz/typing-dots-20261226/badge.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 [![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/jephanz/typing-dots-20261226/rank.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 [![make.fun](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/jephanz/typing-dots-20261226/reward.svg)](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 
